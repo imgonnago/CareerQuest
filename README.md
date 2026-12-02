@@ -23,7 +23,7 @@
 
 ## 🏗️ 시스템 구조
 
-![시스템 구조](docs/images/01_system.png)
+![시스템 구조](https://github.com/user-attachments/assets/45450a0a-eff8-462e-9c9a-ce4344c231d6)
 
 | 구분 | 사용 |
 |---|---|
@@ -77,7 +77,7 @@
 
 채팅 메시지마다 먼저 어느 경로로 답할지 정합니다(`engine/pipeline/stage0_route.py`). 대화는 서버에 저장하지 않고, 프론트가 이전 대화(`history`)를 매번 함께 보냅니다.
 
-![0단계 입력 판단](docs/images/02_route.png)
+![0단계 입력 판단](https://github.com/user-attachments/assets/9456858d-015c-42aa-8469-c4270c2bc46a)
 
 | 경로 | 답하는 방식 | 파일 |
 |---|---|---|
@@ -94,7 +94,7 @@
 
 ## 🔄 취업 가이드 파이프라인 (1~5단계)
 
-![1~5단계 파이프라인](docs/images/03_pipeline.png)
+![1~5단계 파이프라인](https://github.com/user-attachments/assets/7f8c4b33-5dbb-42cb-b2e8-b40119ae537d)
 
 | 단계 | 입력 → 출력 | LLM이 하는 일 | 코드가 하는 일 |
 |---|---|---|---|
@@ -123,7 +123,7 @@
 
 학생에게 줄 정보를 **가이드 슬롯**으로 정해 두고, 슬롯마다 새 대화에서 에이전트 LLM이 도구를 골라 근거를 채웁니다. 한 대화에 모든 슬롯을 맡기면 9B 모델이 일부만 하거나 같은 계획을 되풀이해서 슬롯마다 나눴습니다.
 
-![2단계 에이전트](docs/images/04_agent.png)
+![2단계 에이전트](https://github.com/user-attachments/assets/bb1bf4a7-278f-42b1-81b0-7d08d509b3de)
 
 | 도구 | 내용 |
 |---|---|
@@ -151,7 +151,7 @@
 
 ## 📚 RAG
 
-![RAG 구조](docs/images/05_rag.png)
+![RAG 구조](https://github.com/user-attachments/assets/cbe6efa2-e642-4527-a9a5-284325e7e492)
 
 | 항목 | 설정 |
 |---|---|
